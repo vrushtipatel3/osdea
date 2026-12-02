@@ -179,7 +179,9 @@ Partners: CEAS Tribunal (not automatic), Department of Computer Science, UC rese
     │   ├── session-lab.jpg     Two students at a long table, drones on shelves (landscape)
     │   ├── session-laptop.jpg  Student typing on a laptop at a lab bench (landscape)
     │   ├── session-focus.jpg   Student in a UC sweatshirt on a laptop (portrait)
-    │   └── session-cad.jpg     Student modelling a drone enclosure in CAD (portrait)
+    │   ├── session-cad.jpg     Student modelling a drone enclosure in CAD (portrait)
+    │   ├── session-desk.jpg    Student at a desk with laptop and monitors by a window (portrait; how-it-works.html)
+    │   └── session-bench.jpg   Student typing at a sunlit lab bench with drone batteries (portrait; competition.html)
     └── docs/
         └── OSDEA_Project_Participation_Agreement.docx   Download linked from register.html
 ```
@@ -230,7 +232,7 @@ Dark mode follows the OS via `@media (prefers-color-scheme: dark)`. Always use t
 | `.section`, `.section--tint`, `.section-head` | Section spacing, tinted background, section heading block |
 | `.split`, `.split--even` | Two-column layouts (5:7 and 1:1), stack on mobile |
 | `.paths`, `.path` | Three-ways-to-join row with red top rule |
-| `.photos`, `.p-tall`, `.p-wide`, `.photo-caption` | Home photo grid |
+| `.photo`, `.photo--tall`, `.photo-caption` | One photo per section, beside the text inside a `.split` (alternate sides); `.photo--tall` for portrait shots |
 | `.compare` with `.yes` / `.no` | Provides vs not-provided lists |
 | `.timeline`, `li.is-merge`, `.when` | Vertical commit timeline (How it works) |
 | `.steps` | Auto-numbered steps — **only for real sequences** |
