@@ -340,7 +340,8 @@ People & contact
 - [x] Last names: Yagna Boyapati, Ritesh Janga, Mansurbek Satarov
 - [ ] Partnerships Coordinator (CEAS Tribunal rep) name
 - [ ] General OSDEA contact email (shared address or Prissha’s)
-- [ ] Names of the six supporting students (decided: they will be listed under each lead on team.html)
+- [x] Supporting students listed on team.html (one per lead for now): Prissha → Vrushti Patel, Yagna → Sukhmannat Kaur, Ritesh → Palash Patel, Mansurbek → Bahand Abdulrahman
+- [ ] Keya’s supporting student (pending; team.html shows "to be announced")
 - [ ] Undergraduate co-founder (not on site)
 - [ ] Confirm titles: Dr. Justin Zhan "Head of Computer Science"; Keya Nandi "Alumni Advisor"
 - [ ] Contact/form for faculty proposing projects
