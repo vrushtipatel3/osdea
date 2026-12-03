@@ -114,6 +114,7 @@ Rules:
 | Role | Person | Responsibilities | Support |
 | --- | --- | --- | --- |
 | Faculty Advisor | **Dr. Justin Zhan**, Head of CS | Institutional guidance, faculty engagement, departmental support and resources | — |
+| Faculty Advisor | **Dr. Manish Kumar**, Director of the Applied Autonomy Lab | (responsibilities not yet specified) | — |
 | Founding President | **Prissha Chawla** | Overall direction, relationships, project sourcing, semester schedules, shared Wednesday oversight, event oversight | — |
 | VP, Operations | **Yagna Boyapati** | Timelines, monthly meetings, registration/records, shared Wednesday oversight, operational event coordination | 1 student |
 | Treasurer | **Ritesh Janga** | Financial records, departmental prize coordination, approved expenses, financial compliance | 1 student |
@@ -339,7 +340,7 @@ People & contact
 - [ ] Mansurbek’s approved public email (footer ×6, projects.html, register.html, agreement .docx)
 - [x] Last names: Yagna Boyapati, Ritesh Janga, Mansurbek Satarov
 - [ ] Partnerships Coordinator (CEAS Tribunal rep) name
-- [ ] General OSDEA contact email (shared address or Prissha’s)
+- [x] Footer Contact column (all 6 pages) now shows Vrushti Patel, patel5vr@mail.uc.edu (requested by Vrushti’s advisor, Dec 3, 2026). Registration step 5, the register FAQ, the projects.html help box and the agreement .docx also use Vrushti’s email now. Footer label: "Questions, help choosing a project and project registration:". Mansurbek still leads the Open Source Development Wing on team.html.
 - [x] Supporting students listed on team.html (one per lead for now): Prissha → Vrushti Patel, Yagna → Sukhmannat Kaur, Ritesh → Palash Patel, Mansurbek → Bahand Abdulrahman
 - [ ] Keya’s supporting student (pending; team.html shows "to be announced")
 - [ ] Undergraduate co-founder (not on site)
@@ -362,7 +363,8 @@ Competition
 - [ ] Confirmed judges/guests; official UC office names
 
 Agreement
-- [ ] Replace `[MANSURBEK_EMAIL]`; remove Template note + Working draft footer
+- [x] Replace `[MANSURBEK_EMAIL]` (now Vrushti’s email)
+- [ ] Remove Template note + Working draft footer once the agreement has been reviewed
 - [ ] Decide on electronic signatures
 
 Organization
