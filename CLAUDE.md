@@ -19,7 +19,7 @@ The public website for **OSDEA — the Open Source Development and Entrepreneurs
 
 ## 2. The organization (source of truth for all copy)
 
-All site content comes from two internal documents: **"OSDEA Program Reference" (Document 01)** and the **"Project Participation Agreement"**. Do not invent facts beyond what is written here. If something is not listed here, it is not confirmed; ask the owner or show it as "To be announced".
+All site content comes from two internal documents: **"OSDEA Program Reference" (Document 01)** and the **"Project Participation Agreement"** (the agreement itself is no longer used on the site; registration is now a Google Form, see 2.6). Do not invent facts beyond what is written here. If something is not listed here, it is not confirmed; ask the owner or show it as "To be announced".
 
 ### 2.1 Purpose
 - Encourage meaningful **open-source software development and contributions** through a **semester-long program** connecting students, project advisors and university resources.
@@ -55,30 +55,30 @@ All site content comes from two internal documents: **"OSDEA Program Reference" 
 - Students needing help picking a project contact the **Open Source Development Wing**.
 - OSDEA **does not find teammates**.
 
-### 2.6 Registration (one agreement per project/team)
-1. Team picks a **primary contact**.
-2. Downloads the **Project Participation Agreement** from the website.
-3. Fills in: project title, one-paragraph description, name + UC email of every student, advisor name(s)/email(s)/role/department or organization (if any), open-project reference ID (if relevant).
-4. All students and any advisors sign. Independent teams mark advisor section **"Not applicable"**. Solo participants use the same agreement.
-5. Primary contact **emails it to Mansurbek, Open Source Development Wing Lead** (email not yet approved/public). Suggested subject: **"OSDEA Project Registration — [Project Title] — [Semester]"** (on the site the dashes are written as commas: "OSDEA Project Registration, [project title], [semester]").
-6. OSDEA checks completeness, eligibility, scope, availability, then emails confirmation (or asks for corrections). For listed projects, the accepted project is **removed from the public open-projects list**.
+### 2.6 Registration (one online form per project/team)
+**Changed Dec 2026:** the Word participation agreement and emailing it in were dropped. Teams now register through a Google Form:
+https://docs.google.com/forms/d/e/1FAIpQLSeIIJ9ferCo0zTZp9xP4dkF3Gzo8_dpWzuVEyBBOlXq2lpnVw/viewform
+1. **Only one member from each team** fills out the form. Solo participants register themselves.
+2. They include project and team details, advisor details (if any) and the open-project ID (if a listed project).
+3. OSDEA checks eligibility, scope and availability, then emails confirmation (or asks for corrections). For listed projects, the accepted project is **removed from the public open-projects list** and the team is added to current-teams.html.
 
 Rules:
-- **No separate application form.** **No competitive shortlisting.**
-- Registration is confirmed **only by OSDEA’s email**, not by downloading or submitting.
+- **No competitive shortlisting.** Never tell students to email OSDEA to register, and never link or mention a downloadable agreement.
+- Registration is confirmed **only by OSDEA’s email**, not by submitting the form.
 - If several teams want the same listed project, the advisor and OSDEA resolve it before confirming.
-- Roster/advisor/project changes → notify Mansurbek; material changes → updated agreement.
+- Roster/advisor/project changes → email the contact in the footer; for significant changes OSDEA may ask the team to submit the form again.
 - Projects can **continue into later semesters** with updated registration.
+- **Spring 2027 registration deadline: January 30, 2027** (shown on register.html notice + FAQ, how-it-works.html timeline, current-teams.html).
 
 ### 2.7 Open source and IP
 - Projects should intend a meaningful open-source output/contribution, use appropriate licenses, respect existing project rules, ownership, third-party code and confidential information.
 - Patent-sensitive demos, public release, use of university/external IP → discuss with advisors or UC commercialization resources **before disclosure**.
-- The agreement records participation only. It is **not** an IP assignment, patent waiver or funding contract.
+- Registering records participation only. It is **not** an IP assignment, patent waiver or funding contract.
 
 ### 2.8 Semester program (repeats every Fall and Spring)
 | Stage | What happens |
 | --- | --- |
-| Start of semester | Advertise opportunities; teams pick projects, contact advisors if relevant, register by agreement |
+| Start of semester | Advertise opportunities; teams pick projects, contact advisors if relevant, register with the online form |
 | Weekly development | Students build. Weekly team meetings and advisor meetings (if applicable) encouraged |
 | Weekly working sessions | Optional, encouraged in-person sessions at **UC Digital Futures, fifth floor, open area with desks and chairs**; **tentatively Wednesdays** |
 | Mid-semester | In-person project review with a panel of **CS faculty and graduate students**; constructive feedback, **no elimination** |
@@ -96,7 +96,8 @@ Rules:
 - Every Fall and Spring (so co-op students always have one).
 - **Spring 2027:** intended as an OSDEA competition **within the Department of Computer Science’s late-April symposium** (official event name and schedule TBA).
 - **Fall 2027:** similar **standalone event in December**.
-- Dates, times, venues, and 1st/2nd/3rd **cash prize amounts for both semesters: all TBA**.
+- Dates, times and venues for both semesters: all TBA.
+- **Tentative cash prizes (both semesters):** 1st $1,000, 2nd $750, 3rd $500. Always shown with "(tentative)" until confirmed.
 - Prize money expected from the **Department of Computer Science**; amounts, payment procedure, eligibility and division within teams TBA and must be communicated before the event.
 - OSDEA organizes, recruits judges, coordinates logistics, communicates rules.
 - **Potential judges:** UC faculty, faculty from other universities, industry professionals.
@@ -120,7 +121,7 @@ Rules:
 | Treasurer | **Ritesh Janga** | Financial records, departmental prize coordination, approved expenses, financial compliance | 1 student |
 | Open Source Development Wing Lead | **Mansurbek Satarov** | Project sourcing, advisor connections, **project registration**, technical reviews, evaluation, judges | 2 students |
 | Entrepreneurship & Marketing Wing Lead | **Keya Nandi** (Alumni Advisor) | Entrepreneurship guidance, follow-up opportunities, **website**, marketing, email, outreach | 2 students |
-| Partnerships Coordinator | CEAS Tribunal representative (**TBD**) | Liaison with Tribunal, partner coordination, event logistics, outreach | — |
+| Partnerships Coordinator | ACM representative (**TBD**) | Liaison with ACM@UC, partner coordination, event logistics, outreach | — |
 
 - All student roles open regardless of degree level. Keya serves in an **advisory** capacity; one supporting student serves as the official student lead (UC governance).
 - **Six supporting students** chosen by leads (1 Operations, 1 Finance, 2 Open Source Development, 2 Entrepreneurship & Marketing). Duties flexible, not fixed positions.
@@ -140,7 +141,7 @@ Rules:
 | Late April 2027 | First competition (CS symposium) |
 | Summer/Fall 2027 | Review pilot, carry projects forward, December competition |
 
-Partners: CEAS Tribunal (not automatic), Department of Computer Science, UC research and commercialization offices, innovation/startup programs, Lindner College of Business, faculty, alumni, external professionals.
+Partners: Department of Computer Science, UC research and commercialization offices, innovation/startup programs, Lindner College of Business, faculty, alumni, external professionals.
 
 ### 2.13 Privacy
 - OSDEA keeps a **private** team/project register (project ID, title, members, contact, advisors, agreement date, status, semester). **Never put this data in the repo or on the site.**
@@ -167,9 +168,10 @@ Partners: CEAS Tribunal (not automatic), Department of Computer Science, UC rese
 ├── index.html            Home
 ├── how-it-works.html     Semester timeline, Wednesday sessions, mid-semester review, open source & IP
 ├── projects.html         Open projects (currently empty state + how picking works + help + faculty CTA)
+├── current-teams.html    Confirmed teams for the semester (empty state until registrations are confirmed)
 ├── competition.html      Schedule/prize table, judging criteria, guests, after the competition
 ├── team.html             Leadership roster + "want to help run it?"
-├── register.html         Registration steps, agreement download, FAQ
+├── register.html         Registration steps, Google Form link, deadline, FAQ
 ├── README.md             Short publish/TODO notes
 ├── CLAUDE.md             This file
 ├── .nojekyll             Disables Jekyll on GitHub Pages (keep it)
@@ -183,8 +185,6 @@ Partners: CEAS Tribunal (not automatic), Department of Computer Science, UC rese
     │   ├── session-cad.jpg     Student modelling a drone enclosure in CAD (portrait)
     │   ├── session-desk.jpg    Student at a desk with laptop and monitors by a window (portrait; how-it-works.html)
     │   └── session-bench.jpg   Student typing at a sunlit lab bench with drone batteries (portrait; competition.html)
-    └── docs/
-        └── OSDEA_Project_Participation_Agreement.docx   Download linked from register.html
 ```
 
 Photos were taken at the UC Digital Futures lab, resized to max 1400px and saved as progressive JPEG (~80 quality). Keep new images under ~300 KB; resize before adding.
@@ -219,8 +219,8 @@ Dark mode follows the OS via `@media (prefers-color-scheme: dark)`. Always use t
 ### 5.4 Layout
 - Content width `--wrap: 1120px` via `.wrap`. Left-aligned throughout.
 - Sections alternate plain and `.section--tint`; dark `.cta-band` closes some pages.
-- Radii: `--radius-s: 6px` (buttons, inputs), `--radius-l: 14px` (photos, tables, download, empty state).
-- Mobile breakpoint for nav: 920px (hamburger "Menu" button). Other breakpoints: 860, 820, 760, 600px.
+- Radii: `--radius-s: 6px` (buttons, inputs), `--radius-l: 14px` (photos, tables, empty state).
+- Mobile breakpoint for nav: 1080px (hamburger "Menu" button). Other breakpoints: 860, 820, 760, 600px.
 
 ### 5.5 Component classes (reuse these; don’t invent parallel ones)
 | Class | What it is |
@@ -240,7 +240,6 @@ Dark mode follows the OS via `@media (prefers-color-scheme: dark)`. Always use t
 | `.table-wrap`, `td.tba` | Scrollable table container; italic muted "To be announced" cells |
 | `.people`, `.person`, `.role`, `.support` | Team grid / also used for project listings |
 | `.empty` | Dashed empty-state box (Open projects) |
-| `.download`, `.file-ico` | Agreement download block |
 | `.faq` | `<details>/<summary>` accordion with +/– |
 | `.ticks` | Bulleted list with red markers |
 | `.cta-band` | Dark call-to-action band |
@@ -258,19 +257,19 @@ Dark mode follows the OS via `@media (prefers-color-scheme: dark)`. Always use t
 ## 6. Writing style for site copy
 
 - Plain, direct, student-facing. Sentence case for headings and buttons ("Register a project", not "Register A Project").
-- Active voice; buttons say exactly what happens ("Download the agreement", "Browse open projects").
+- Active voice; buttons say exactly what happens ("Open the registration form", "Browse open projects").
 - Short sentences, specific facts, no marketing filler.
 - Typographic apostrophes and quotes in visible text (’ “ ”); straight quotes only inside HTML/CSS/JS syntax.
 - Avoid em dashes in visible copy; the site uses commas and full stops instead.
-- Name things by what users understand: "the participation agreement", "Wednesday working sessions", "mid-semester review", "the competition".
-- Consistent terms: **OSDEA**, **Open Source Development Wing**, **Entrepreneurship and Marketing Wing**, **UC Digital Futures**, **participation agreement**, **primary contact**, **open project / listed project**, **advisor** (not mentor).
+- Name things by what users understand: "the registration form", "Wednesday working sessions", "mid-semester review", "the competition".
+- Consistent terms: **OSDEA**, **Open Source Development Wing**, **Entrepreneurship and Marketing Wing**, **UC Digital Futures**, **registration form**, **open project / listed project**, **advisor** (not mentor).
 
 ---
 
 ## 7. How the HTML is organized (important for edits)
 
-- **Each page is a complete, standalone HTML file.** The `<head>`, header (logo + nav) and footer are **duplicated in all six pages**. There is no template/include system.
-- **Any change to the nav, header, footer, `<head>` (fonts, favicon, meta) or contact info must be applied to all six HTML files.** After editing, grep to confirm all six match.
+- **Each page is a complete, standalone HTML file.** The `<head>`, header (logo + nav) and footer are **duplicated in all seven pages**. There is no template/include system.
+- **Any change to the nav, header, footer, `<head>` (fonts, favicon, meta) or contact info must be applied to all seven HTML files.** After editing, grep to confirm all seven match.
 - Active nav link: the current page’s `<a>` has `aria-current="page"`. The "Register a project" button gets `aria-current="page"` only on register.html.
 - Each page has a unique `<title>` ("Page | OSDEA, University of Cincinnati") and `<meta name="description">`.
 - Favicon is an inline SVG data URI (the red branch glyph) in each `<head>`.
@@ -286,12 +285,8 @@ Dark mode follows the OS via `@media (prefers-color-scheme: dark)`. Always use t
 
 ## 8. Common tasks — exact recipes
 
-### 8.1 Fill in Mansurbek’s email (once approved)
-Every spot is marked with a `TODO` comment and visible text "Email to be announced" / "Email address to be announced". Locations:
-- Footer of all 6 pages (Contact column).
-- `projects.html` — "Not sure what to work on?" section.
-- `register.html` — step 5 "Email it to Mansurbek".
-Replace the visible text with `<a href="mailto:EMAIL">EMAIL</a>`, delete the TODO comment, keep everything else. Also update the agreement .docx (8.5).
+### 8.1 Contact email
+The footer Contact column on all seven pages and the projects.html help box show Vrushti Patel’s email for questions. Registration is by Google Form only (2.6); do not reintroduce “email us to register” wording.
 
 ### 8.2 Add open projects
 In `projects.html`, replace the `.empty` block with:
@@ -308,26 +303,38 @@ In `projects.html`, replace the `.empty` block with:
 ```
 Project ID format is **not yet decided**; `OSDEA-S27-01` is only an example — confirm with the owner. When a team is confirmed for a listed project, **remove it** from the page. Never add made-up example projects to the live page. If all projects are taken, restore the empty state.
 
+### 8.2b Add a confirmed team to Current teams
+In `current-teams.html`, once OSDEA has confirmed a registration (submitted via the Google Form), replace the `.empty` block with `<div class="people">` (first time only) and add one entry per team:
+```html
+<article class="person">
+  <span class="role">Team name</span>
+  <h3>Project title</h3>
+  <p>One-paragraph description.</p>
+  <p class="support">Team members: Name, Name</p>
+</article>
+```
+Only list member names the students agreed to show publicly (the register FAQ promises no personal info is shared without permission). Never add emails. Restore the empty state at the start of each new semester and update the semester in the hero.
+
 ### 8.3 Fill in competition details
 `competition.html` table: rows Date, Time, Venue, 1st/2nd/3rd place, columns Spring 2027 / Fall 2027. Replace a cell’s text and **remove `class="tba"`** from that `<td>` once real. Also update the note under the table about prize eligibility/splitting when known, and change "Proposed criteria" wording once the rubric is final.
 
 ### 8.4 Fill in Wednesday session time / first date / review details
 `how-it-works.html`: the small table in "Wednesday working sessions" (Time, First session have `class="tba"`), and the "Mid-semester review" muted line "Date, time, venue and presentation format to be announced." If Wednesday is confirmed, remove "(tentative)" here and on the home page caption, and on the timeline item.
 
-### 8.5 Update the participation agreement
-The .docx in `assets/docs/` still contains `[MANSURBEK_EMAIL]`, an internal "Template note" line and a "Working draft" footer. These must be fixed in Word (or with python-docx) and the file replaced **with the same filename**, because `register.html` links to `assets/docs/OSDEA_Project_Participation_Agreement.docx`. If the filename changes, update the link.
+### 8.5 Registration form
+The Google Form link (2.6) appears on register.html (hero button + step 3). If the form URL changes, update both. The Word agreement and `assets/docs/` were removed in Dec 2026.
 
 ### 8.6 Add last names / team changes
-`team.html` — each `.person` article: `.role` (role label), `h3` (name), `p` (responsibilities), optional `.support` ("Supported by N students"). Keep the order: Faculty Advisor, Founding President, VP Operations, Treasurer, Open Source Development Wing Lead, Entrepreneurship and Marketing Wing Lead, Partnerships Coordinator.
+`team.html` — each `.person` article: `.role` (role label), `h3` (name), `p` (responsibilities), optional `.support` ("Supported by N students"). Keep the order: Faculty Advisor, Founding President, VP Operations, Treasurer, Open Source Development Wing Lead, Entrepreneurship and Marketing Wing Lead, Partnerships Coordinator (ACM representative; replaced the CEAS Tribunal rep in Dec 2026).
 
 ### 8.7 After RSO approval
-Update or remove the `.notice` in `index.html` hero, the footer-note line on all six pages ("Proposed launch Spring 2027. Dates, funding, space access and organization registration are pending confirmation."), "proposed" wording in the footer description, and the Team page lead ("This roster is proposed…").
+Update or remove the `.notice` in `index.html` hero, the footer-note line on all seven pages ("Proposed launch Spring 2027. Dates, funding, space access and organization registration are pending confirmation."), "proposed" wording in the footer description, and the Team page lead ("This roster is proposed…").
 
 ### 8.8 Add or replace photos
 Put them in `assets/img/`, resized (max ~1400px long side, JPEG ~80 quality). Always write meaningful `alt` text describing the scene (no names unless the person agreed). Use `loading="lazy"` below the fold. Only use photos of people who agreed to appear on a public site.
 
 ### 8.9 Change brand colors or fonts
-Edit the tokens at the top of `assets/css/style.css` (both the light `:root` and the dark media query). Fonts: change the Google Fonts `<link>` in all six heads and the `--font` / `--mono` variables.
+Edit the tokens at the top of `assets/css/style.css` (both the light `:root` and the dark media query). Fonts: change the Google Fonts `<link>` in all seven heads and the `--font` / `--mono` variables.
 
 ### 8.10 Custom domain (optional, later)
 Settings → Pages → Custom domain, plus a `CNAME` file at the repo root containing the domain. Relative links keep working.
@@ -337,15 +344,14 @@ Settings → Pages → Custom domain, plus a `CNAME` file at the repo root conta
 ## 9. Open items / not yet confirmed (as of December 2, 2026)
 
 People & contact
-- [ ] Mansurbek’s approved public email (footer ×6, projects.html, register.html, agreement .docx)
 - [x] Last names: Yagna Boyapati, Ritesh Janga, Mansurbek Satarov
-- [ ] Partnerships Coordinator (CEAS Tribunal rep) name
-- [x] Footer Contact column (all 6 pages) now shows Vrushti Patel, patel5vr@mail.uc.edu (requested by Vrushti’s advisor, Dec 3, 2026). Registration step 5, the register FAQ, the projects.html help box and the agreement .docx also use Vrushti’s email now. Footer label: "Questions, help choosing a project and project registration:". Mansurbek still leads the Open Source Development Wing on team.html.
+- [x] Footer Contact column (all 6 pages) now shows Vrushti Patel, patel5vr@mail.uc.edu (requested by Vrushti’s advisor, Dec 3, 2026). The register FAQ (team changes) and the projects.html help box also use Vrushti’s email. Footer label: "Questions and help choosing a project:". Mansurbek still leads the Open Source Development Wing on team.html.
 - [x] Supporting students listed on team.html (one per lead for now): Prissha → Vrushti Patel, Yagna → Sukhmannat Kaur, Ritesh → Palash Patel, Mansurbek → Bahand Abdulrahman
+- [ ] Partnerships Coordinator (ACM representative) name
 - [ ] Keya’s supporting student (pending; team.html shows "to be announced")
 - [ ] Undergraduate co-founder (not on site)
 - [ ] Confirm titles: Dr. Justin Zhan "Head of Computer Science"; Keya Nandi "Alumni Advisor"
-- [ ] Contact/form for faculty proposing projects
+- [x] Faculty/advisor project proposal form: Google Form linked from the "Propose a project as an advisor" section at the bottom of projects.html
 
 Projects
 - [ ] ~10 mentored project listings for Spring 2027 (expected January 2027)
@@ -358,19 +364,17 @@ Sessions & review
 Competition
 - [ ] Spring 2027 date/time/venue + official CS symposium name
 - [ ] Fall 2027 date/time/venue
-- [ ] Six prize amounts; payment, eligibility, split within teams
+- [x] Prize amounts (tentative, both semesters): 1st $1,000, 2nd $750, 3rd $500. Shown on competition.html with "(tentative)"; remove that once funding is confirmed
+- [ ] Payment, eligibility, split within teams
 - [ ] Final rubric, presentation length, deliverables, procedure, conflict-of-interest and tie-break rules
 - [ ] Confirmed judges/guests; official UC office names
 
-Agreement
-- [x] Replace `[MANSURBEK_EMAIL]` (now Vrushti’s email)
-- [ ] Remove Template note + Working draft footer once the agreement has been reviewed
-- [ ] Decide on electronic signatures
+Registration
+- [x] Word agreement replaced by a Google Form, filled out by one member per team (Dec 2026)
 
 Organization
 - [ ] UC RSO status (then update notices — see 8.7)
 - [ ] CS department prize funding confirmed
-- [ ] CEAS Tribunal partnership confirmed
 
 Not on the site yet (only add when decided)
 - [ ] Optional reflection forms
@@ -378,7 +382,7 @@ Not on the site yet (only add when decided)
 
 Site
 - [ ] Consent from students in photos
-- [ ] Real OSDEA logo (current logo is an inline SVG branch glyph in the header of each page; replace in all six)
+- [ ] Real OSDEA logo (current logo is an inline SVG branch glyph in the header of each page; replace in all seven)
 - [ ] Optional custom domain
 
 Find remaining placeholders with: `grep -rn "To be announced\|TODO\|tentative" *.html`
@@ -391,8 +395,8 @@ Find remaining placeholders with: `grep -rn "To be announced\|TODO\|tentative" *
 - **Responsive:** check at ~390px (phone), ~768px (tablet), ~1280px (desktop). No horizontal page scroll; wide tables scroll inside `.table-wrap`.
 - **Dark mode:** check both themes; no hard-coded colors.
 - **Reduced motion:** respected via the media query at the top of the CSS; keep it.
-- **Links:** all relative; download link works; no 404s between pages.
-- **Consistency:** header/footer identical across all six pages (diff them).
+- **Links:** all relative (external links: Google Forms only); no 404s between pages.
+- **Consistency:** header/footer identical across all seven pages (diff them).
 - **No secrets or private data** in the repo (no rosters, signed agreements, personal emails, tracker data).
 - **Valid HTML**, no console errors.
 - **Performance:** no new heavy libraries; images compressed; no external scripts besides Google Fonts.

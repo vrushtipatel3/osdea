@@ -84,7 +84,7 @@ p { margin: 0 0 1em; max-width: 68ch; }
 .nav .btn { margin-left: .5rem; }
 .nav-toggle { display: none; background: none; border: 1px solid var(--line); border-radius: var(--radius-s); padding: .45rem .7rem; font: inherit; color: var(--ink); cursor: pointer; }
 
-@media (max-width: 920px) {
+@media (max-width: 1080px) {
   .nav-toggle { display: inline-block; }
   .nav { display: none; position: absolute; inset: 68px 0 auto 0; flex-direction: column; align-items: stretch; padding: .75rem 1.25rem 1.25rem; background: var(--surface); border-bottom: 1px solid var(--line); }
   .nav.open { display: flex; }
@@ -117,6 +117,7 @@ p { margin: 0 0 1em; max-width: 68ch; }
 .hero h1 { max-width: 14ch; }
 .hero .lead { margin-top: 1.25rem; }
 .hero .notice { margin-top: 2rem; }
+.page-hero .notice { margin-top: 1.5rem; max-width: 68ch; }
 .page-hero { padding-block: clamp(2.75rem, 6vw, 4.5rem) clamp(1.5rem, 3vw, 2.5rem); border-bottom: 1px solid var(--line); }
 .page-hero h1 { font-size: clamp(2.1rem, 4.6vw, 3.4rem); max-width: 20ch; }
 .crumb { font-weight: 600; color: var(--red-ink); margin-bottom: .75rem; display: block; font-size: .95rem; }
@@ -219,15 +220,6 @@ td.tba { color: var(--muted); font-style: italic; }
 }
 .empty h2 { font-size: 1.6rem; }
 
-/* ---------- Download block ---------- */
-.download {
-  display: flex; flex-wrap: wrap; align-items: center; gap: 1.25rem;
-  padding: 1.5rem; border: 1px solid var(--line); border-radius: var(--radius-l); background: var(--surface);
-}
-.download .file-ico { width: 48px; height: 58px; flex: none; }
-.download div { flex: 1 1 260px; }
-.download h3 { margin: 0 0 .2rem; }
-.download p { margin: 0; color: var(--muted); font-size: .95rem; }
 
 /* ---------- FAQ ---------- */
 .faq details { border-bottom: 1px solid var(--line); }

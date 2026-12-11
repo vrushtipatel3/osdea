@@ -9,11 +9,9 @@ Static site (plain HTML/CSS, no build step) for GitHub Pages.
 
 ## Before launch: fill in the TODOs
 Search the files for `TODO` and "to be announced":
-- Mansurbek's approved public email (footer on every page, projects.html, register.html)
 - Wednesday session time and first date (how-it-works.html)
 - Mid-semester review details (how-it-works.html)
-- Competition dates, times, venues, prize amounts (competition.html)
+- Competition dates, times, venues, final prize amounts (competition.html)
 - Open project listings (projects.html — template in the comment)
-- Replace `[MANSURBEK_EMAIL]` inside assets/docs/OSDEA_Project_Participation_Agreement.docx
 
 Colors and fonts: top of assets/css/style.css.
