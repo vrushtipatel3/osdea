@@ -233,7 +233,7 @@ Dark mode follows the OS via `@media (prefers-color-scheme: dark)`. Always use t
 | `.section`, `.section--tint`, `.section-head` | Section spacing, tinted background, section heading block |
 | `.split`, `.split--even` | Two-column layouts (5:7 and 1:1), stack on mobile |
 | `.paths`, `.path` | Three-ways-to-join row with red top rule |
-| `.photo`, `.photo--tall`, `.photo-caption` | One photo per section, beside the text inside a `.split` (alternate sides); `.photo--tall` for portrait shots |
+| `.photo`, `.photo--tall`, `.photo--wide`, `.photo-caption` | One photo per section, beside the text inside a `.split` (alternate sides). Default 4:3; `.photo--wide` (3:2) when the text beside it is short; `.photo--tall` for portrait shots. Use inline `object-position` to keep the subject in frame |
 | `.compare` with `.yes` / `.no` | Provides vs not-provided lists |
 | `.timeline`, `li.is-merge`, `.when` | Vertical commit timeline (How it works) |
 | `.steps` | Auto-numbered steps — **only for real sequences** |
