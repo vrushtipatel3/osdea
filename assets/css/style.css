@@ -212,7 +212,9 @@ td.tba { color: var(--muted); font-style: italic; }
 .person .role { font-weight: 700; color: var(--red-ink); font-size: .95rem; display: block; }
 .person h3 { margin: .2rem 0 .5rem; font-size: 1.35rem; }
 .person p { color: var(--muted); margin: 0; font-size: .98rem; }
-.person .support { margin-top: .6rem; font-size: .9rem; color: var(--ink); }
+.person .support { margin-top: 1rem; padding-top: .75rem; border-top: 1px solid var(--line); font-size: 1rem; color: var(--ink); }
+.person .support strong { font-weight: 700; font-size: 1.1rem; }
+.person .support .support-label { color: var(--muted); }
 
 /* ---------- Empty state ---------- */
 .empty {
