@@ -326,7 +326,7 @@ Only list member names the students agreed to show publicly (the register FAQ pr
 The Google Form link (2.6) appears on register.html (hero button + step 3). If the form URL changes, update both. The Word agreement and `assets/docs/` were removed in Dec 2026.
 
 ### 8.6 Add last names / team changes
-`team.html` — each `.person` article: `.role` (role label), `h3` (name), `p` (responsibilities), optional `.support`, written as `<p class="support"><span class="support-label">Supported by</span> <strong>Name</strong></p>` (grey label, bold name). Keep the order: Faculty Advisor, Founding President, VP Operations, Treasurer, Open Source Development Wing Co-Leads (Mansurbek, then Abhishek), Entrepreneurship and Marketing Wing Lead, Partnerships Coordinator (ACM representative; replaced the CEAS Tribunal rep in Dec 2026).
+`team.html` — each `.person` article: `.role` (role label), `h3` (name), `p` (responsibilities), optional `.support`, written as `<p class="support"><span class="support-label">Supported by</span> <strong>Name</strong></p>` (grey label, bold name). Keep the order: Faculty Advisor, Founding President, VP Operations, Treasurer, Open Source Development Wing Co-Leads (one card: "Mansurbek Satarov, Abhishek Chandra"), Entrepreneurship and Marketing Wing Lead, Partnerships Coordinator (ACM representative; replaced the CEAS Tribunal rep in Dec 2026).
 
 ### 8.7 After RSO approval
 Update or remove the `.notice` in `index.html` hero, the footer-note line on all seven pages ("Proposed launch Spring 2027. Dates, funding, space access and organization registration are pending confirmation."), "proposed" wording in the footer description, and the Team page lead ("This roster is proposed…").
