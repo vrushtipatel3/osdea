@@ -346,7 +346,7 @@ Settings → Pages → Custom domain, plus a `CNAME` file at the repo root conta
 
 People & contact
 - [x] Last names: Yagna Boyapati, Ritesh Janga, Mansurbek Satarov
-- [x] Footer Contact column (all 6 pages) now shows Vrushti Patel, patel5vr@mail.uc.edu (requested by Vrushti’s advisor, Dec 3, 2026). The register FAQ (team changes) and the projects.html help box also use Vrushti’s email. Footer label: "Questions and help choosing a project:". Mansurbek still leads the Open Source Development Wing on team.html.
+- [x] Footer Contact column (all 6 pages) now shows Vrushti Patel, patel5vr@mail.uc.edu (requested by Vrushti’s advisor, Dec 3, 2026). The register FAQ (team changes) and the projects.html help box also use Vrushti’s email. Footer label: "Questions or help choosing a project:". Mansurbek still leads the Open Source Development Wing on team.html.
 - [x] Supporting students listed on team.html (one per lead for now): Prissha → Vrushti Patel, Yagna → Sukhmannat Kaur, Ritesh → Palash Patel, Mansurbek → Bahand Abdulrahman
 - [ ] Partnerships Coordinator (ACM representative) name
 - [ ] Keya’s supporting student (pending; team.html shows "to be announced")
